@@ -1,0 +1,68 @@
+#hero{
+    background-image: url(../img/imagen1.jpg);
+    color: #fff;
+    font-weight: bold;
+    padding: 150px 0px;
+}
+
+#hero h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 35px;
+
+}
+
+#compromiso_social{
+    color: #000;
+    padding: 0px 0px;
+}
+
+#compromiso_social p{
+    font-size: 15px;
+    color: #7d7c7cd5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#compromiso_social h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 22px;
+}
+
+#integridad_etica{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 100px 0px;
+}
+
+#integridad_etica h1{
+    font-size: 22px;
+    color: #000;
+}
+
+#integridad_etica p{
+    font-size: 15px;
+    color: #7d7c7cd5;
+}
+
+.material-symbols-outlined{
+    color: #193cc7;
+    font-size: 50px;
+    padding: 20px 0px;
+}
+
+
+
+#footer{
+    color: #818080;
+    background-color: #fff;
+    padding: 40px 0px;
+}
+
+#footer p{
+    margin: 0;
+    font-size: 12px;
+}
+
+#footer span{
+    color: #263ef6;
+    font-size: 20px;
+}
